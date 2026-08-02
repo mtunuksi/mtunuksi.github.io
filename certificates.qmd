@@ -16,6 +16,14 @@ format:
 
 ---
 
+## GRAPH Courses Generative AI for Work & Research Productivity Certificate
+**Global Research on Public Health and Analysis**
+
+<iframe src="zablon-Generative-AI.pdf" width="100%" height="600px">
+</iframe>
+
+---
+
 ## GRAPH Courses RBB Certificate
 **Global Research on Public Health and Analysis**
 
