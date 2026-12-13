@@ -16,7 +16,7 @@ website:
       - text: "Certificates"
         file: certificates.qmd
       - text: "Transcripts"
-        file: transcript.qmd.qmd
+        file: transcript.qmd
     right:
       - about.qmd
       - icon: github
