@@ -16,11 +16,7 @@ format:
 
 ---
 
-<<<<<<< HEAD
-## GRAPH Courses Generative AI for Work & Research Productivity Certificate
-=======
 ## GRAPH Courses Generative AI for Work & Research Certificate
->>>>>>> 5f7c467013760555f1b724921081c797fdfb13ae
 **Global Research on Public Health and Analysis**
 
 <iframe src="zablon-Generative-AI.pdf" width="100%" height="600px">

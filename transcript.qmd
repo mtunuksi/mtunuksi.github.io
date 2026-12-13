@@ -8,11 +8,11 @@ format:
     self-contained: true
 ---
 
-
 ## BSc. Industrial Chemistry Transcripts
+
 **Awarded on 20th August 2021**
 
 <iframe src="ianzab_transcripts.pdf" width="100%" height="600px">
+
 </iframe>
 
----
