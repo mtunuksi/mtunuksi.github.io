@@ -210,6 +210,7 @@
     "text": "Diabetes in China: Cohort Exploration & Glycaemic Risk Modelling R Epidemiology Public health Regression Tidyverse China carries one of the world’s largest diabetes burdens. This project asks a deceptively simple question: if you measure someone’s fasting blood glucose and body weight today, how well does that predict where their glucose will be years from now? Using a 200-participant multi-site cohort dataset, I explored that trajectory with tidyverse EDA and linear regression in R.here"
   },
   {
+<<<<<<< HEAD
     "objectID": "certificates.html#graph-courses-generative-ai-for-work-research-productivity-certificate",
     "href": "certificates.html#graph-courses-generative-ai-for-work-research-productivity-certificate",
     "title": "Certificates",
@@ -229,5 +230,12 @@
     "title": "Academic Transcript",
     "section": "",
     "text": "Awarded on 20th August 2021"
+=======
+    "objectID": "certificates.html#graph-courses-generative-ai-for-work-research-certificate",
+    "href": "certificates.html#graph-courses-generative-ai-for-work-research-certificate",
+    "title": "Certificates",
+    "section": "GRAPH Courses Generative AI for Work & Research Certificate",
+    "text": "GRAPH Courses Generative AI for Work & Research Certificate\nGlobal Research on Public Health and Analysis"
+>>>>>>> 5f7c467013760555f1b724921081c797fdfb13ae
   }
 ]
